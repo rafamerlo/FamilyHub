@@ -1,2 +1,2 @@
-# family-hub
+# Family Hub
 
